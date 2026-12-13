@@ -61,6 +61,7 @@ result = math.sqrt(16)
 # Import specific functions
 from math import sqrt, pi
 result = sqrt(16)
+radius = 5
 circle_area = pi * radius ** 2
 
 # Import with alias
